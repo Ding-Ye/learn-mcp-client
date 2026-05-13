@@ -1,0 +1,11 @@
+$ ./s01 -v "list the files in /tmp"
+[step 1] assistant.content="" tool_calls=1
+[step 1]  tool list_files(map[path:/tmp]) -> (stub) /tmp contains 3 entries: a.txt b.log c.tmp
+[step 2] assistant.content="I found three files in /tmp: a.txt, b.log, c.tmp." tool_calls=0
+
+final: I found three files in /tmp: a.txt, b.log, c.tmp.
+messages:
+  [0] role=user      content="list the files in /tmp" tools=0
+  [1] role=assistant content="" tools=1
+  [2] role=tool      content="(stub) /tmp contains 3 entries: a.txt b.log c.tmp" tools=0
+  [3] role=assistant content="I found three files in /tmp: a.txt, b.log, c.tmp." tools=0

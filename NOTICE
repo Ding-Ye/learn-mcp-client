@@ -1,0 +1,12 @@
+learn-mcp-client
+Copyright 2026 Ding-Ye
+
+This learning companion repository contains annotated TypeScript excerpts
+from huggingface/huggingface.js (packages/mcp-client):
+  https://github.com/huggingface/huggingface.js/tree/main/packages/mcp-client
+  Copyright (c) 2023 Hugging Face
+  Licensed under the MIT License.
+
+Excerpts appear under `upstream-readings/` and in the "Upstream Source
+Reading" section of each chapter doc. They are reproduced for
+educational commentary under the MIT license.
